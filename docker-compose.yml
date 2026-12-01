@@ -1,0 +1,26 @@
+services:
+  newsfeed:
+    build: .
+    restart: unless-stopped
+    ports:
+      # Reachable on your home network at http://<server-ip>:8000.
+      # If you only use the Cloudflare Tunnel, you can remove this.
+      - "8000:8000"
+    volumes:
+      - ./data:/data
+    env_file:
+      - path: .env
+        required: false
+
+  # Public HTTPS access through Cloudflare Tunnel (needed for phone push notifications).
+  # Start it with:  docker compose --profile tunnel up -d
+  # Setup steps: see "Deploying on a home server" in README.md.
+  cloudflared:
+    image: cloudflare/cloudflared:2024.11.0
+    profiles: ["tunnel"]
+    restart: unless-stopped
+    command: tunnel --no-autoupdate run
+    environment:
+      - TUNNEL_TOKEN=${CLOUDFLARE_TUNNEL_TOKEN}
+    depends_on:
+      - newsfeed

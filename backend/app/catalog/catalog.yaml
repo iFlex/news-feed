@@ -1,0 +1,371 @@
+# Curated, ready-to-add sources shown in Sources → Catalog.
+# `categories` are suggestions, matched by name against your categories when you add one.
+# Verify entries with:  .venv\Scripts\python scripts\check_catalog.py
+
+groups:
+  - Tech news
+  - AI & LLMs
+  - "Career: infrastructure & SRE"
+  - Open source & GitHub
+  - Engineering blogs
+  - Research papers (arXiv)
+  - Science
+  - Security
+  - Hardware & chips
+  - Gaming
+  - Space, aviation & drones
+  - Psychology & neuroscience
+  - World & economics
+  - EU policy & law
+  - Entertainment
+
+entries:
+  # ── Tech news ───────────────────────────────────────────────────────────
+  - { group: Tech news, name: The Verge, type: rss, config: { url: "https://www.theverge.com/rss/index.xml" }, description: "Everything from The Verge: tech, science, entertainment.", categories: [Computer Hardware, Gaming, Entertainment] }
+  - { group: Tech news, name: The Verge — Tech, type: rss, config: { url: "https://www.theverge.com/rss/tech/index.xml" }, description: "Gadgets, apps and the tech industry.", categories: [Computer Hardware] }
+  - { group: Tech news, name: The Verge — Science, type: rss, config: { url: "https://www.theverge.com/rss/science/index.xml" }, description: "Science and space coverage.", categories: [General Science] }
+  - { group: Tech news, name: The Verge — Entertainment, type: rss, config: { url: "https://www.theverge.com/rss/entertainment/index.xml" }, description: "Film, TV and streaming.", categories: [Entertainment] }
+  - { group: Tech news, name: Ars Technica, type: rss, config: { url: "https://feeds.arstechnica.com/arstechnica/index" }, description: "All of Ars Technica.", categories: [Computer Hardware] }
+  - { group: Tech news, name: Ars Technica — Tech Lab, type: rss, config: { url: "https://feeds.arstechnica.com/arstechnica/technology-lab" }, description: "In-depth technology coverage.", categories: [Programming, Computer Hardware] }
+  - { group: Tech news, name: Ars Technica — Gadgets, type: rss, config: { url: "https://feeds.arstechnica.com/arstechnica/gadgets" }, description: "Hardware reviews and gadget news.", categories: [Computer Hardware] }
+  - { group: Tech news, name: Ars Technica — Tech Policy, type: rss, config: { url: "https://feeds.arstechnica.com/arstechnica/tech-policy" }, description: "Law, regulation and the tech industry.", categories: [Geopolitics] }
+  - { group: Tech news, name: Wired, type: rss, config: { url: "https://www.wired.com/feed/rss" }, description: "Technology, science and culture.", categories: [] }
+  - { group: Tech news, name: TechCrunch, type: rss, config: { url: "https://techcrunch.com/feed/" }, description: "Startups and the tech business.", categories: [] }
+  - { group: Tech news, name: Engadget, type: rss, config: { url: "https://www.engadget.com/rss.xml" }, description: "Consumer electronics and gadgets.", categories: [Computer Hardware] }
+  - { group: Tech news, name: MIT Technology Review, type: rss, config: { url: "https://www.technologyreview.com/feed/" }, description: "Emerging technology and its impact.", categories: [General Science] }
+  - { group: Tech news, name: IEEE Spectrum, type: rss, config: { url: "https://spectrum.ieee.org/feeds/feed.rss" }, description: "Engineering and applied science from IEEE.", categories: [Computer Hardware] }
+  - { group: Tech news, name: The Register, type: rss, config: { url: "https://www.theregister.com/headlines.atom" }, description: "Enterprise tech news with attitude.", categories: [Cloud Computing] }
+  - { group: Tech news, name: 404 Media, type: rss, config: { url: "https://www.404media.co/rss/" }, description: "Independent tech journalism.", categories: [] }
+  - { group: Tech news, name: Hacker News — Front page, type: rss, config: { url: "https://hnrss.org/frontpage" }, description: "Everything on the HN front page.", categories: [Programming] }
+  - { group: Tech news, name: Hacker News — 300+ points, type: rss, config: { url: "https://hnrss.org/frontpage?points=300" }, description: "Only the most upvoted HN stories.", categories: [Programming] }
+  - { group: Tech news, name: Lobsters, type: rss, config: { url: "https://lobste.rs/rss" }, description: "Computing-focused link aggregator.", categories: [Programming] }
+
+  - { group: Tech news, name: Stratechery, paywalled: true, type: rss, config: { url: "https://stratechery.com/feed/" }, description: "Ben Thompson on tech strategy. Subscribers get a private full-text feed link.", categories: [] }
+  - { group: Tech news, name: The Information, paywalled: true, type: rss, config: { url: "https://www.theinformation.com/feed" }, description: "Subscription tech business reporting.", categories: [] }
+
+  # ── AI & LLMs ───────────────────────────────────────────────────────────
+  - { group: AI & LLMs, name: OpenAI news, type: rss, config: { url: "https://openai.com/news/rss.xml" }, description: "Announcements and research from OpenAI.", categories: [AI] }
+  - { group: AI & LLMs, name: Google DeepMind blog, type: rss, config: { url: "https://deepmind.google/blog/rss.xml" }, description: "Gemini, research and releases from Google DeepMind.", categories: [AI] }
+  - { group: AI & LLMs, name: Google Research blog, type: rss, config: { url: "https://research.google/blog/rss/" }, description: "Research across ML, systems and science at Google.", categories: [AI] }
+  - { group: AI & LLMs, name: Microsoft Research, type: rss, config: { url: "https://www.microsoft.com/en-us/research/feed/" }, description: "Research from Microsoft, much of it on AI.", categories: [AI] }
+  - { group: AI & LLMs, name: Mistral AI news, type: rss, config: { url: "https://mistral.ai/news/rss" }, description: "Model releases from Mistral.", categories: [AI] }
+  - { group: AI & LLMs, name: Hugging Face blog, type: rss, config: { url: "https://huggingface.co/blog/feed.xml" }, description: "Open models, datasets and tooling.", categories: [AI] }
+  - { group: AI & LLMs, name: NVIDIA Technical Blog, type: rss, config: { url: "https://developer.nvidia.com/blog/feed/" }, description: "GPU computing, training and inference engineering.", categories: [AI, Computer Hardware] }
+  - { group: AI & LLMs, name: AWS Machine Learning blog, type: rss, config: { url: "https://aws.amazon.com/blogs/machine-learning/feed/" }, description: "Building with ML and generative AI on AWS.", categories: [AI, Cloud Computing] }
+  - { group: AI & LLMs, name: "Anthropic & Meta AI in the news", type: news_search, config: { query: '"Anthropic" OR "Meta AI" OR "Claude AI"' }, description: "Neither lab publishes a feed, so this follows coverage of their announcements.", categories: [AI] }
+  - { group: AI & LLMs, name: Import AI (Jack Clark), type: rss, config: { url: "https://importai.substack.com/feed" }, description: "Weekly digest of important AI research.", categories: [AI] }
+  - { group: AI & LLMs, name: Interconnects (Nathan Lambert), type: rss, config: { url: "https://www.interconnects.ai/feed" }, description: "Open models, post-training and the AI industry.", categories: [AI] }
+  - { group: AI & LLMs, name: Latent Space, type: rss, config: { url: "https://www.latent.space/feed" }, description: "AI engineering news and long interviews.", categories: [AI] }
+  - { group: AI & LLMs, name: Ahead of AI (Sebastian Raschka), type: rss, config: { url: "https://magazine.sebastianraschka.com/feed" }, description: "How LLMs work, explained in depth.", categories: [AI] }
+  - { group: AI & LLMs, name: Lilian Weng, type: rss, config: { url: "https://lilianweng.github.io/index.xml" }, description: "Long-form technical deep dives on ML.", categories: [AI] }
+  - { group: AI & LLMs, name: Andrej Karpathy, type: rss, config: { url: "https://karpathy.github.io/feed.xml" }, description: "Occasional posts from Andrej Karpathy.", categories: [AI] }
+  - { group: AI & LLMs, name: Chip Huyen, type: rss, config: { url: "https://huyenchip.com/feed.xml" }, description: "ML systems and building AI applications.", categories: [AI] }
+  - { group: AI & LLMs, name: One Useful Thing (Ethan Mollick), type: rss, config: { url: "https://www.oneusefulthing.org/feed" }, description: "What AI changes for work and learning.", categories: [AI] }
+  - { group: AI & LLMs, name: AI Snake Oil, type: rss, config: { url: "https://www.aisnakeoil.com/feed" }, description: "Separating real AI progress from hype.", categories: [AI] }
+  - { group: AI & LLMs, name: The Gradient, type: rss, config: { url: "https://thegradient.pub/rss/" }, description: "Essays on AI research and its implications.", categories: [AI] }
+  - { group: AI & LLMs, name: Last Week in AI, type: rss, config: { url: "https://lastweekin.ai/feed" }, description: "Weekly AI news roundup.", categories: [AI] }
+  - { group: AI & LLMs, name: The Verge — AI, type: rss, config: { url: "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml" }, description: "AI coverage from The Verge.", categories: [AI] }
+  - { group: AI & LLMs, name: Ars Technica — AI, type: rss, config: { url: "https://arstechnica.com/ai/feed/" }, description: "AI coverage from Ars Technica.", categories: [AI] }
+  - { group: AI & LLMs, name: MIT Technology Review — AI, type: rss, config: { url: "https://www.technologyreview.com/topic/artificial-intelligence/feed" }, description: "AI coverage from MIT Technology Review.", categories: [AI] }
+  - { group: AI & LLMs, name: TechCrunch — AI, type: rss, config: { url: "https://techcrunch.com/category/artificial-intelligence/feed/" }, description: "AI startups and industry news.", categories: [AI] }
+  - { group: AI & LLMs, name: r/LocalLLaMA (top of the day), type: rss, config: { url: "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=day" }, description: "Running open models locally: the community's best posts.", categories: [AI] }
+  - { group: AI & LLMs, name: "GitHub rising — LLM tools", type: github, config: { topic: llm, created_within_days: 30, min_stars: 100 }, description: "New LLM projects gaining stars fast.", categories: [AI, Open Source] }
+
+  # ── Career: infrastructure & SRE ────────────────────────────────────────
+  - { group: "Career: infrastructure & SRE", name: LWN.net, type: rss, config: { url: "https://lwn.net/headlines/rss" }, description: "The definitive Linux and kernel news source.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: Linux kernel releases, type: rss, config: { url: "https://www.kernel.org/feeds/kdist.xml" }, description: "New mainline, stable and longterm kernels.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: InfoQ, type: rss, config: { url: "https://feed.infoq.com/" }, description: "Software architecture, engineering practices and conference talks.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: Kubernetes blog, type: rss, config: { url: "https://kubernetes.io/feed.xml" }, description: "Releases and features, straight from the project.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: Confluent blog (Kafka), type: rss, config: { url: "https://www.confluent.io/rss.xml" }, description: "Kafka and streaming data from the people who built it.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: The New Stack, type: rss, config: { url: "https://thenewstack.io/feed/" }, description: "Cloud native, DevOps and platform engineering news.", categories: [Career, Cloud Computing] }
+  - { group: "Career: infrastructure & SRE", name: AWS News blog, type: rss, config: { url: "https://aws.amazon.com/blogs/aws/feed/" }, description: "New AWS services and features.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: Backblaze blog, type: rss, config: { url: "https://www.backblaze.com/blog/feed/" }, description: "Storage at scale, including the famous drive-failure stats.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: HashiCorp blog, type: rss, config: { url: "https://www.hashicorp.com/blog/feed.xml" }, description: "Terraform, Vault, Consul and infrastructure as code.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: Pulumi blog, type: rss, config: { url: "https://www.pulumi.com/blog/rss.xml" }, description: "Infrastructure as code with real programming languages.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: Grafana Labs blog, type: rss, config: { url: "https://grafana.com/blog/index.xml" }, description: "Grafana, Loki, Tempo, Mimir and observability practice.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: Prometheus blog, type: rss, config: { url: "https://prometheus.io/blog/feed.xml" }, description: "News from the Prometheus project.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: OpenTelemetry blog, type: rss, config: { url: "https://opentelemetry.io/blog/index.xml" }, description: "Tracing, metrics and logs standards.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: SRE Weekly, type: rss, config: { url: "https://sreweekly.com/feed/" }, description: "Weekly roundup of SRE articles and real incident write-ups.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: PagerDuty blog, type: rss, config: { url: "https://www.pagerduty.com/feed/" }, description: "Incident management and on-call practice.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: incident.io blog, type: rss, config: { url: "https://incident.io/blog.xml" }, description: "Incident response, on-call and post-incident learning.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: Honeycomb blog, type: rss, config: { url: "https://www.honeycomb.io/rss/blog.xml" }, description: "Observability and debugging production systems.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: Public post-mortems (danluu), type: rss, config: { url: "https://github.com/danluu/post-mortems/commits/master.atom" }, description: "New additions to the well-known collection of public post-mortems.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: GitHub status incidents, type: rss, config: { url: "https://www.githubstatus.com/history.rss" }, description: "Real incident timelines and resolutions from GitHub.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: APNIC blog, type: rss, config: { url: "https://blog.apnic.net/feed/" }, description: "Internet routing, DNS, IPv6 and protocol measurements.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: IETF blog, type: rss, config: { url: "https://www.ietf.org/blog/feed/" }, description: "Where QUIC, HTTP/3, TLS and other protocols are standardized.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: webrtcHacks, type: rss, config: { url: "https://webrtchacks.com/feed/" }, description: "In-depth WebRTC engineering.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: Last Week in AWS, type: rss, config: { url: "https://www.lastweekinaws.com/feed/" }, description: "Corey Quinn on AWS and cloud cost.", categories: [Career] }
+  - { group: "Career: infrastructure & SRE", name: FinOps Foundation, type: rss, config: { url: "https://www.finops.org/feed/" }, description: "Cloud financial management and cost practices.", categories: [Career] }
+
+  # ── Open source & GitHub ────────────────────────────────────────────────
+  - { group: Open source & GitHub, name: "GitHub rising — all", type: github, config: { created_within_days: 7, min_stars: 200 }, description: "New repos (last 7 days) already past 200 stars.", categories: [Open Source] }
+  - { group: Open source & GitHub, name: "GitHub rising — emulators & console tools", type: github, config: { query: emulator, created_within_days: 60, min_stars: 50 }, description: "New emulators and console homebrew tools, the AnyPS5 kind.", categories: [Open Source, Gaming] }
+  - { group: Open source & GitHub, name: "GitHub rising — Kubernetes", type: github, config: { topic: kubernetes, created_within_days: 30, min_stars: 30 }, description: "New Kubernetes tools gaining traction.", categories: [Open Source, Career] }
+  - { group: Open source & GitHub, name: "GitHub rising — observability", type: github, config: { topic: observability, created_within_days: 60, min_stars: 20 }, description: "New monitoring, tracing and logging projects.", categories: [Open Source, Career] }
+  - { group: Open source & GitHub, name: "GitHub rising — databases", type: github, config: { topic: database, created_within_days: 60, min_stars: 30 }, description: "New databases and storage engines.", categories: [Open Source, Career] }
+  - { group: Open source & GitHub, name: "GitHub rising — Rust", type: github, config: { language: Rust, created_within_days: 14, min_stars: 100 }, description: "New Rust projects gaining stars.", categories: [Open Source] }
+  - { group: Open source & GitHub, name: "GitHub rising — Go", type: github, config: { language: Go, created_within_days: 14, min_stars: 100 }, description: "New Go projects gaining stars.", categories: [Open Source] }
+  - { group: Open source & GitHub, name: "GitHub rising — self-hosted", type: github, config: { topic: self-hosted, created_within_days: 30, min_stars: 50 }, description: "New self-hostable apps for a home server.", categories: [Open Source] }
+  - { group: Open source & GitHub, name: GitHub Trending (daily), type: rss, config: { url: "https://mshibanami.github.io/GitHubTrendingRSS/daily/all.xml" }, description: "GitHub's daily trending page, as a feed.", categories: [Open Source] }
+  - { group: Open source & GitHub, name: Show HN (100+ points), type: rss, config: { url: "https://hnrss.org/show?points=100" }, description: "Projects people launched on Hacker News that took off.", categories: [Open Source] }
+
+  # ── Engineering blogs ───────────────────────────────────────────────────
+  - { group: Engineering blogs, name: Netflix TechBlog, type: rss, config: { url: "https://netflixtechblog.com/feed" }, description: "How Netflix builds and runs its platform.", categories: [Programming, Distributed Systems] }
+  - { group: Engineering blogs, name: Spotify Engineering, type: rss, config: { url: "https://engineering.atspotify.com/feed/" }, description: "Engineering at Spotify.", categories: [Programming] }
+  - { group: Engineering blogs, name: Meta Engineering, type: rss, config: { url: "https://engineering.fb.com/feed/" }, description: "Infrastructure, AI and more at Meta.", categories: [Programming] }
+  - { group: Engineering blogs, name: Cloudflare Blog, type: rss, config: { url: "https://blog.cloudflare.com/rss/" }, description: "Networking, security and performance.", categories: [Programming, Hacking & Security] }
+  - { group: Engineering blogs, name: Stripe Blog, type: rss, config: { url: "https://stripe.com/blog/feed.rss" }, description: "Engineering and product at Stripe.", categories: [Programming] }
+  - { group: Engineering blogs, name: Dropbox Tech, type: rss, config: { url: "https://dropbox.tech/feed" }, description: "Engineering at Dropbox.", categories: [Programming] }
+  - { group: Engineering blogs, name: GitHub Engineering, type: rss, config: { url: "https://github.blog/engineering/feed/" }, description: "How GitHub is built.", categories: [Programming] }
+  - { group: Engineering blogs, name: Slack Engineering, type: rss, config: { url: "https://slack.engineering/feed/" }, description: "Engineering at Slack.", categories: [Programming] }
+  - { group: Engineering blogs, name: Airbnb Engineering, type: rss, config: { url: "https://medium.com/feed/airbnb-engineering" }, description: "Engineering and data science at Airbnb.", categories: [Programming] }
+  - { group: Engineering blogs, name: Pinterest Engineering, type: rss, config: { url: "https://medium.com/feed/pinterest-engineering" }, description: "Engineering at Pinterest.", categories: [Programming] }
+  - { group: Engineering blogs, name: Discord Engineering, type: rss, config: { url: "https://discord.com/blog/rss.xml" }, description: "Discord's blog, including engineering posts.", categories: [Programming] }
+  - { group: Engineering blogs, name: AWS Architecture Blog, type: rss, config: { url: "https://aws.amazon.com/blogs/architecture/feed/" }, description: "Cloud architecture patterns from AWS.", categories: [Cloud Computing] }
+  - { group: Engineering blogs, name: Google Cloud Blog, type: rss, config: { url: "https://cloudblog.withgoogle.com/rss/" }, description: "News and engineering from Google Cloud.", categories: [Cloud Computing] }
+  - { group: Engineering blogs, name: All Things Distributed, type: rss, config: { url: "https://www.allthingsdistributed.com/atom.xml" }, description: "Werner Vogels (Amazon CTO).", categories: [Cloud Computing, Distributed Systems] }
+  - { group: Engineering blogs, name: Marc Brooker, type: rss, config: { url: "https://brooker.co.za/blog/rss.xml" }, description: "Distributed systems at AWS.", categories: [Distributed Systems] }
+  - { group: Engineering blogs, name: Murat Demirbas (Metadata), type: rss, config: { url: "https://muratbuffalo.blogspot.com/feeds/posts/default" }, description: "Distributed systems research, paper reviews.", categories: [Distributed Systems] }
+  - { group: Engineering blogs, name: Aphyr (Jepsen), type: rss, config: { url: "https://aphyr.com/posts.atom" }, description: "Database correctness and distributed systems.", categories: [Distributed Systems] }
+  - { group: Engineering blogs, name: Martin Fowler, type: rss, config: { url: "https://martinfowler.com/feed.atom" }, description: "Software design and architecture.", categories: [Programming] }
+  - { group: Engineering blogs, name: Julia Evans, type: rss, config: { url: "https://jvns.ca/atom.xml" }, description: "Clear explanations of systems and tools.", categories: [Programming] }
+  - { group: Engineering blogs, name: Dan Luu, type: rss, config: { url: "https://danluu.com/atom.xml" }, description: "Long-form essays on software and hardware.", categories: [Programming] }
+  - { group: Engineering blogs, name: Simon Willison, type: rss, config: { url: "https://simonwillison.net/atom/everything/" }, description: "LLMs, Python and web development.", categories: [Programming] }
+  - { group: Engineering blogs, name: The Pragmatic Engineer, paywalled: true, type: rss, config: { url: "https://newsletter.pragmaticengineer.com/feed" }, description: "Big Tech and startup engineering culture.", categories: [Programming] }
+  - { group: Engineering blogs, name: ByteByteGo, type: rss, config: { url: "https://blog.bytebytego.com/feed" }, description: "System design explained visually.", categories: [Distributed Systems] }
+
+  # ── arXiv ───────────────────────────────────────────────────────────────
+  - { group: Research papers (arXiv), name: "arXiv cs.AI — Artificial Intelligence", type: arxiv, config: { category: cs.AI, max_results: 30 }, description: "Latest AI papers.", categories: [AI] }
+  - { group: Research papers (arXiv), name: "arXiv cs.LG — Machine Learning", type: arxiv, config: { category: cs.LG, max_results: 30 }, description: "Latest machine learning papers.", categories: [AI] }
+  - { group: Research papers (arXiv), name: "arXiv cs.CL — Language & NLP", type: arxiv, config: { category: cs.CL, max_results: 30 }, description: "Computation and language.", categories: [AI] }
+  - { group: Research papers (arXiv), name: "arXiv cs.CV — Computer Vision", type: arxiv, config: { category: cs.CV, max_results: 30 }, description: "Computer vision and pattern recognition.", categories: [AI] }
+  - { group: Research papers (arXiv), name: "arXiv cs.DC — Distributed Computing", type: arxiv, config: { category: cs.DC, max_results: 30 }, description: "Distributed, parallel and cluster computing.", categories: [Distributed Systems] }
+  - { group: Research papers (arXiv), name: "arXiv cs.CR — Cryptography & Security", type: arxiv, config: { category: cs.CR, max_results: 30 }, description: "Security and cryptography research.", categories: [Hacking & Security] }
+  - { group: Research papers (arXiv), name: "arXiv cs.AR — Hardware Architecture", type: arxiv, config: { category: cs.AR, max_results: 30 }, description: "Computer architecture and hardware.", categories: [Computer Hardware] }
+  - { group: Research papers (arXiv), name: "arXiv cs.RO — Robotics", type: arxiv, config: { category: cs.RO, max_results: 30 }, description: "Robotics, including drones and autonomy.", categories: [Drones] }
+  - { group: Research papers (arXiv), name: "arXiv cs.SE — Software Engineering", type: arxiv, config: { category: cs.SE, max_results: 30 }, description: "Software engineering research.", categories: [Programming] }
+  - { group: Research papers (arXiv), name: "arXiv cs.PL — Programming Languages", type: arxiv, config: { category: cs.PL, max_results: 30 }, description: "Programming languages research.", categories: [Programming] }
+  - { group: Research papers (arXiv), name: "arXiv cs.NI — Networking", type: arxiv, config: { category: cs.NI, max_results: 30 }, description: "Networking and internet architecture.", categories: [Cloud Computing] }
+  - { group: Research papers (arXiv), name: "arXiv cs.OS — Operating Systems", type: arxiv, config: { category: cs.OS, max_results: 30 }, description: "Operating systems research.", categories: [Programming] }
+  - { group: Research papers (arXiv), name: "arXiv cs.HC — Human-Computer Interaction", type: arxiv, config: { category: cs.HC, max_results: 30 }, description: "HCI research.", categories: [Psychology] }
+  - { group: Research papers (arXiv), name: "arXiv quant-ph — Quantum Physics", type: arxiv, config: { category: quant-ph, max_results: 30 }, description: "Quantum physics and computing.", categories: [General Science] }
+  - { group: Research papers (arXiv), name: "arXiv q-bio.NC — Neurons & Cognition", type: arxiv, config: { category: q-bio.NC, max_results: 30 }, description: "Computational neuroscience and cognition.", categories: [Psychology] }
+  - { group: Research papers (arXiv), name: "arXiv astro-ph — Astrophysics", type: arxiv, config: { category: astro-ph, max_results: 30 }, description: "Astrophysics.", categories: [General Science] }
+  - { group: Research papers (arXiv), name: "arXiv econ.GN — General Economics", type: arxiv, config: { category: econ.GN, max_results: 30 }, description: "Economics research.", categories: [Geopolitics] }
+
+  # ── Science ─────────────────────────────────────────────────────────────
+  - { group: Science, name: Quanta Magazine, type: rss, config: { url: "https://www.quantamagazine.org/feed/" }, description: "Math, physics, biology and computer science.", categories: [General Science] }
+  - { group: Science, name: Nature, type: rss, config: { url: "https://www.nature.com/nature.rss" }, description: "Research and news from Nature.", categories: [General Science] }
+  - { group: Science, name: Science (AAAS) News, type: rss, config: { url: "https://www.science.org/rss/news_current.xml" }, description: "News from the journal Science.", categories: [General Science] }
+  - { group: Science, name: Phys.org, type: rss, config: { url: "https://phys.org/rss-feed/" }, description: "Physics, chemistry, earth and space news.", categories: [General Science] }
+  - { group: Science, name: ScienceDaily, type: rss, config: { url: "https://www.sciencedaily.com/rss/all.xml" }, description: "Research news across fields.", categories: [General Science] }
+  - { group: Science, name: Ars Technica — Science, type: rss, config: { url: "https://feeds.arstechnica.com/arstechnica/science" }, description: "Science coverage from Ars Technica.", categories: [General Science] }
+
+  # ── Security ────────────────────────────────────────────────────────────
+  - { group: Security, name: Krebs on Security, type: rss, config: { url: "https://krebsonsecurity.com/feed/" }, description: "Investigative cybercrime reporting.", categories: [Hacking & Security] }
+  - { group: Security, name: Schneier on Security, type: rss, config: { url: "https://www.schneier.com/feed/atom/" }, description: "Bruce Schneier on security and policy.", categories: [Hacking & Security] }
+  - { group: Security, name: BleepingComputer, type: rss, config: { url: "https://www.bleepingcomputer.com/feed/" }, description: "Security news, breaches and malware.", categories: [Hacking & Security] }
+  - { group: Security, name: The Record, type: rss, config: { url: "https://therecord.media/feed" }, description: "Cybersecurity news from Recorded Future.", categories: [Hacking & Security] }
+  - { group: Security, name: The Hacker News, type: rss, config: { url: "https://feeds.feedburner.com/TheHackersNews" }, description: "Cybersecurity news.", categories: [Hacking & Security] }
+  - { group: Security, name: Google Project Zero, type: rss, config: { url: "https://googleprojectzero.blogspot.com/feeds/posts/default" }, description: "Vulnerability research from Google.", categories: [Hacking & Security] }
+  - { group: Security, name: PortSwigger Research, type: rss, config: { url: "https://portswigger.net/research/rss" }, description: "Web security research.", categories: [Hacking & Security] }
+  - { group: Security, name: Troy Hunt, type: rss, config: { url: "https://www.troyhunt.com/rss/" }, description: "Data breaches and web security.", categories: [Hacking & Security] }
+
+  # ── Hardware & chips ────────────────────────────────────────────────────
+  - { group: Hardware & chips, name: Tom's Hardware, type: rss, config: { url: "https://www.tomshardware.com/feeds/all" }, description: "PC hardware news and reviews.", categories: [Computer Hardware] }
+  - { group: Hardware & chips, name: ServeTheHome, type: rss, config: { url: "https://www.servethehome.com/feed/" }, description: "Servers, storage and networking.", categories: [Computer Hardware] }
+  - { group: Hardware & chips, name: Phoronix, type: rss, config: { url: "https://www.phoronix.com/rss.php" }, description: "Linux hardware and benchmarks.", categories: [Computer Hardware] }
+  - { group: Hardware & chips, name: Chips and Cheese, type: rss, config: { url: "https://chipsandcheese.com/feed/" }, description: "Deep dives into CPU and GPU microarchitecture.", categories: [Computer Hardware] }
+  - { group: Hardware & chips, name: TechPowerUp, type: rss, config: { url: "https://www.techpowerup.com/rss/news" }, description: "PC hardware news.", categories: [Computer Hardware] }
+  - { group: Hardware & chips, name: SemiAnalysis, paywalled: true, type: rss, config: { url: "https://semianalysis.com/feed/" }, description: "Semiconductor industry analysis.", categories: [Hardware Manufacturing] }
+  - { group: Hardware & chips, name: Fabricated Knowledge, paywalled: true, type: rss, config: { url: "https://www.fabricatedknowledge.com/feed" }, description: "Semiconductor business and technology.", categories: [Hardware Manufacturing] }
+  - { group: Hardware & chips, name: Asianometry, type: rss, config: { url: "https://www.asianometry.com/feed" }, description: "Semiconductors and Asian tech history.", categories: [Hardware Manufacturing] }
+  - { group: Hardware & chips, name: Semiconductor Engineering, type: rss, config: { url: "https://semiengineering.com/feed/" }, description: "Chip design and manufacturing.", categories: [Hardware Manufacturing] }
+
+  # ── Gaming ──────────────────────────────────────────────────────────────
+  - { group: Gaming, name: Eurogamer, type: rss, config: { url: "https://www.eurogamer.net/feed" }, description: "Games news and reviews.", categories: [Gaming] }
+  - { group: Gaming, name: The Verge — Games, type: rss, config: { url: "https://www.theverge.com/rss/games/index.xml" }, description: "Gaming coverage from The Verge.", categories: [Gaming] }
+  - { group: Gaming, name: Ars Technica — Gaming, type: rss, config: { url: "https://feeds.arstechnica.com/arstechnica/gaming" }, description: "Gaming coverage from Ars Technica.", categories: [Gaming] }
+  - { group: Gaming, name: Polygon, type: rss, config: { url: "https://www.polygon.com/rss/index.xml" }, description: "Games, film and culture.", categories: [Gaming] }
+  - { group: Gaming, name: Rock Paper Shotgun, type: rss, config: { url: "https://www.rockpapershotgun.com/feed" }, description: "PC gaming.", categories: [Gaming] }
+  - { group: Gaming, name: PC Gamer, type: rss, config: { url: "https://www.pcgamer.com/rss/" }, description: "PC gaming news and hardware.", categories: [Gaming] }
+  - { group: Gaming, name: Digital Foundry (YouTube), type: youtube, config: { channel: "@digitalfoundry" }, description: "Technical analysis of games and consoles.", categories: [Gaming Consoles] }
+  - { group: Gaming, name: Nintendo Life, type: rss, config: { url: "https://www.nintendolife.com/feeds/latest" }, description: "Nintendo news.", categories: [Gaming Consoles] }
+  - { group: Gaming, name: Push Square, type: rss, config: { url: "https://www.pushsquare.com/feeds/latest" }, description: "PlayStation news.", categories: [Gaming Consoles] }
+  - { group: Gaming, name: Pure Xbox, type: rss, config: { url: "https://www.purexbox.com/feeds/latest" }, description: "Xbox news.", categories: [Gaming Consoles] }
+
+  # ── Space, aviation & drones ────────────────────────────────────────────
+  - { group: "Space, aviation & drones", name: Simple Flying, type: rss, config: { url: "https://simpleflying.com/feed/" }, description: "Commercial aviation news.", categories: [Aviation] }
+  - { group: "Space, aviation & drones", name: The Air Current, paywalled: true, type: rss, config: { url: "https://theaircurrent.com/feed/" }, description: "Aviation industry reporting.", categories: [Aviation] }
+  - { group: "Space, aviation & drones", name: The Aviationist, type: rss, config: { url: "https://theaviationist.com/feed/" }, description: "Military and civil aviation.", categories: [Aviation] }
+  - { group: "Space, aviation & drones", name: AeroTime, type: rss, config: { url: "https://www.aerotime.aero/feed" }, description: "Aviation news.", categories: [Aviation] }
+  - { group: "Space, aviation & drones", name: SpaceNews, type: rss, config: { url: "https://spacenews.com/feed/" }, description: "The space industry.", categories: [General Science] }
+  - { group: "Space, aviation & drones", name: NASASpaceflight, type: rss, config: { url: "https://www.nasaspaceflight.com/feed/" }, description: "Launches and spaceflight.", categories: [General Science] }
+  - { group: "Space, aviation & drones", name: DroneDJ, type: rss, config: { url: "https://dronedj.com/feed/" }, description: "Drone news.", categories: [Drones] }
+  - { group: "Space, aviation & drones", name: DroneLife, type: rss, config: { url: "https://dronelife.com/feed/" }, description: "Commercial drone industry.", categories: [Drones] }
+  - { group: "Space, aviation & drones", name: DroneXL, type: rss, config: { url: "https://dronexl.co/feed/" }, description: "Drone news and regulation.", categories: [Drones] }
+
+  # ── Psychology & neuroscience ───────────────────────────────────────────
+  - { group: Psychology & neuroscience, name: PsyPost, type: rss, config: { url: "https://www.psypost.org/feed/" }, description: "Psychology and neuroscience research news.", categories: [Psychology] }
+  - { group: Psychology & neuroscience, name: ScienceDaily — Mind & Brain, type: rss, config: { url: "https://www.sciencedaily.com/rss/mind_brain.xml" }, description: "Mind and brain research.", categories: [Psychology] }
+  - { group: Psychology & neuroscience, name: Neuroscience News, type: rss, config: { url: "https://neurosciencenews.com/feed/" }, description: "Neuroscience research news.", categories: [Psychology] }
+  - { group: Psychology & neuroscience, name: APS — Association for Psychological Science, type: rss, config: { url: "https://www.psychologicalscience.org/feed" }, description: "News from APS.", categories: [Psychology] }
+
+  # ── World & economics ───────────────────────────────────────────────────
+  - { group: World & economics, name: Foreign Affairs, paywalled: true, type: rss, config: { url: "https://www.foreignaffairs.com/rss.xml" }, description: "International relations analysis.", categories: [Geopolitics] }
+  - { group: World & economics, name: Foreign Policy, type: rss, config: { url: "https://foreignpolicy.com/feed/" }, description: "Global affairs news and analysis.", categories: [Geopolitics] }
+  - { group: World & economics, name: War on the Rocks, type: rss, config: { url: "https://warontherocks.com/feed/" }, description: "Strategy and national security.", categories: [Geopolitics] }
+  - { group: World & economics, name: The Diplomat, type: rss, config: { url: "https://thediplomat.com/feed/" }, description: "Asia-Pacific affairs.", categories: [Geopolitics] }
+  - { group: World & economics, name: BBC News — World, type: rss, config: { url: "https://feeds.bbci.co.uk/news/world/rss.xml" }, description: "World news from the BBC.", categories: [Geopolitics] }
+  - { group: World & economics, name: Al Jazeera, type: rss, config: { url: "https://www.aljazeera.com/xml/rss/all.xml" }, description: "World news.", categories: [Geopolitics] }
+  - { group: World & economics, name: The Economist — Finance & economics, paywalled: true, type: rss, config: { url: "https://www.economist.com/finance-and-economics/rss.xml" }, description: "Economics coverage from The Economist.", categories: [Geopolitics] }
+  - { group: World & economics, name: Marginal Revolution, type: rss, config: { url: "https://marginalrevolution.com/feed" }, description: "Tyler Cowen and Alex Tabarrok on economics.", categories: [Geopolitics] }
+  - { group: World & economics, name: Noahpinion, type: rss, config: { url: "https://www.noahpinion.blog/feed" }, description: "Noah Smith on economics and politics.", categories: [Geopolitics] }
+
+  - { group: World & economics, name: Financial Times, paywalled: true, type: rss, config: { url: "https://www.ft.com/rss/home" }, description: "Business and world news from the FT.", categories: [Geopolitics] }
+  - { group: World & economics, name: The Wall Street Journal — World, paywalled: true, type: rss, config: { url: "https://feeds.a.dj.com/rss/RSSWorldNews.xml" }, description: "World news from the WSJ.", categories: [Geopolitics] }
+  - { group: World & economics, name: The New York Times — World, paywalled: true, type: rss, config: { url: "https://rss.nytimes.com/services/xml/rss/nyt/World.xml" }, description: "World news from the NYT.", categories: [Geopolitics] }
+  - { group: World & economics, name: The Atlantic, paywalled: true, type: rss, config: { url: "https://www.theatlantic.com/feed/all/" }, description: "Long-form journalism.", categories: [] }
+
+  # ── EU policy & law ─────────────────────────────────────────────────────
+  - { group: EU policy & law, name: "EUR-Lex — new directives & regulations", type: eurlex, config: { act_types: "directive, regulation", days: 60 }, description: "Every newly adopted EU directive and regulation (incl. implementing and delegated acts).", categories: [EU Policy] }
+  - { group: EU policy & law, name: "EUR-Lex — Commission proposals", type: eurlex, config: { act_types: "proposal", days: 90 }, description: "New legislative proposals: laws in the pipeline.", categories: [EU Policy] }
+  - { group: EU policy & law, name: "EUR-Lex — digital identity & trust services", type: eurlex, config: { act_types: "regulation, directive, decision", keywords: "digital identity, electronic identification, trust services, eIDAS", days: 1095 }, description: "eIDAS 2 and the EU Digital Identity Wallet rules.", categories: [EU Policy] }
+  - { group: EU policy & law, name: "EUR-Lex — AI, data & cybersecurity", type: eurlex, config: { act_types: "regulation, directive, decision", keywords: "artificial intelligence, cybersecurity, cyber resilience, data act, data governance", days: 365 }, description: "AI Act, Data Act, NIS2 and Cyber Resilience Act acts.", categories: [EU Policy] }
+  - { group: EU policy & law, name: "Have Your Say — new initiatives", type: eu_initiatives, config: {}, description: "All Commission initiatives and consultations open for feedback.", categories: [EU Policy] }
+  - { group: EU policy & law, name: "Have Your Say — digital", type: eu_initiatives, config: { topic: DIGITAL }, description: "Digital-economy initiatives and consultations.", categories: [EU Policy] }
+  - { group: EU policy & law, name: "Have Your Say — digital identity", type: eu_initiatives, config: { text: "digital identity" }, description: "Initiatives about the EU Digital Identity Wallet and eIDAS.", categories: [EU Policy] }
+  - { group: EU policy & law, name: Shaping Europe's digital future, type: rss, config: { url: "https://digital-strategy.ec.europa.eu/en/rss.xml" }, description: "European Commission news on digital policy, including the Digital Identity Wallet.", categories: [EU Policy] }
+  - { group: EU policy & law, name: European Parliament — press releases, type: rss, config: { url: "https://www.europarl.europa.eu/rss/doc/press-releases/en.xml" }, description: "Votes, positions and debates.", categories: [EU Policy] }
+  - { group: EU policy & law, name: "EU Digital Identity Wallet — framework releases", type: rss, config: { url: "https://github.com/eu-digital-identity-wallet/eudi-doc-architecture-and-reference-framework/releases.atom" }, description: "New versions of the official Architecture and Reference Framework (first-hand).", categories: [EU Policy] }
+  - { group: EU policy & law, name: "EU Digital Identity Wallet — reference app releases", type: rss, config: { url: "https://github.com/eu-digital-identity-wallet/eudi-app-android-wallet-ui/releases.atom" }, description: "Releases of the official reference wallet app.", categories: [EU Policy] }
+  - { group: EU policy & law, name: Euractiv, type: rss, config: { url: "https://www.euractiv.com/feed/" }, description: "EU affairs news.", categories: [EU Policy] }
+  - { group: EU policy & law, name: Politico Europe, type: rss, config: { url: "https://www.politico.eu/feed/" }, description: "European politics and policy.", categories: [EU Policy] }
+
+  # ── Entertainment ───────────────────────────────────────────────────────
+  - { group: Entertainment, name: Variety, type: rss, config: { url: "https://variety.com/feed/" }, description: "Film, TV and the entertainment business.", categories: [Entertainment] }
+  - { group: Entertainment, name: The Hollywood Reporter, type: rss, config: { url: "https://www.hollywoodreporter.com/feed/" }, description: "Entertainment news.", categories: [Entertainment] }
+  - { group: Entertainment, name: Deadline, type: rss, config: { url: "https://deadline.com/feed/" }, description: "Hollywood breaking news.", categories: [Entertainment] }
+  - { group: Entertainment, name: IndieWire, type: rss, config: { url: "https://www.indiewire.com/feed/" }, description: "Film and TV criticism.", categories: [Entertainment] }
+
+# Packs: add a whole set of sources in one click. The pack's category is created if needed;
+# sources you already have just get filed under it too. `include` narrows broad feeds by keyword.
+packs:
+  - id: ai
+    name: "AI & LLMs"
+    description: >-
+      Labs' own announcements, researchers' newsletters, AI news desks, arXiv papers, new LLM projects
+      on GitHub, and Hacker News filtered to AI.
+    category: { name: AI, color: "#0e7490", icon: "🤖" }
+    entries:
+      - OpenAI news
+      - Google DeepMind blog
+      - Google Research blog
+      - Microsoft Research
+      - Mistral AI news
+      - Hugging Face blog
+      - NVIDIA Technical Blog
+      - AWS Machine Learning blog
+      - "Anthropic & Meta AI in the news"
+      - Import AI (Jack Clark)
+      - Interconnects (Nathan Lambert)
+      - Latent Space
+      - Ahead of AI (Sebastian Raschka)
+      - Lilian Weng
+      - Andrej Karpathy
+      - Chip Huyen
+      - One Useful Thing (Ethan Mollick)
+      - AI Snake Oil
+      - The Gradient
+      - Last Week in AI
+      - The Verge — AI
+      - Ars Technica — AI
+      - MIT Technology Review — AI
+      - TechCrunch — AI
+      - r/LocalLLaMA (top of the day)
+      - "GitHub rising — LLM tools"
+      - Simon Willison
+      - "arXiv cs.AI — Artificial Intelligence"
+      - "arXiv cs.LG — Machine Learning"
+      - "arXiv cs.CL — Language & NLP"
+      - { name: "Hacker News — Front page", include: [AI, LLM, LLMs, GPT, Claude, Gemini, Llama, Mistral, OpenAI, Anthropic, DeepMind, transformer, inference, fine-tuning, RAG, agent, agents, diffusion, neural network, machine learning] }
+  - id: career
+    name: "Career: infrastructure & SRE"
+    description: >-
+      Linux, CS research, software engineering, Kubernetes/Kafka/storage, infrastructure as code,
+      observability, SRE, real incidents, incident management, network protocols and cloud cost.
+    category: { name: Career, color: "#0f766e", icon: "🧭" }
+    entries:
+      - LWN.net
+      - Linux kernel releases
+      - InfoQ
+      - Kubernetes blog
+      - Confluent blog (Kafka)
+      - AWS News blog
+      - Backblaze blog
+      - HashiCorp blog
+      - Pulumi blog
+      - Grafana Labs blog
+      - Prometheus blog
+      - OpenTelemetry blog
+      - SRE Weekly
+      - PagerDuty blog
+      - incident.io blog
+      - Honeycomb blog
+      - Public post-mortems (danluu)
+      - GitHub status incidents
+      - APNIC blog
+      - IETF blog
+      - webrtcHacks
+      - Last Week in AWS
+      - FinOps Foundation
+      - The New Stack
+      - The Pragmatic Engineer
+      - ByteByteGo
+      - Marc Brooker
+      - Murat Demirbas (Metadata)
+      - Aphyr (Jepsen)
+      - Dan Luu
+      - Julia Evans
+      - All Things Distributed
+      - AWS Architecture Blog
+      - "arXiv cs.DC — Distributed Computing"
+      - "arXiv cs.OS — Operating Systems"
+      - "arXiv cs.NI — Networking"
+      - "arXiv cs.SE — Software Engineering"
+      - "GitHub rising — Kubernetes"
+      - "GitHub rising — observability"
+      - { name: Google Cloud Blog, include: [Bigtable, Spanner, BigQuery, GKE, Kubernetes, storage, SRE, outage, incident] }
+      - { name: Cloudflare Blog, include: [QUIC, HTTP/3, TLS, BGP, DNS, WebRTC, post-mortem, postmortem, outage, incident, Linux, kernel] }
+      - { name: "Hacker News — Front page", include: [Kubernetes, Kafka, Postgres, Linux, kernel, outage, postmortem, post-mortem, incident, SRE, observability, Prometheus, Grafana, QUIC, WebRTC, Terraform, S3, cloud cost, FinOps, distributed] }
+      - { name: Phoronix, include: [kernel, Linux 6, Linux 7, scheduler, filesystem, io_uring, eBPF] }
+  - id: open-source
+    name: "Open source discovery"
+    description: Spot new GitHub projects early, before they go mainstream (rising repos, trending, Show HN).
+    category: { name: Open Source, color: "#7c3aed", icon: "🌱" }
+    entries:
+      - "GitHub rising — all"
+      - "GitHub rising — emulators & console tools"
+      - "GitHub rising — Kubernetes"
+      - "GitHub rising — observability"
+      - "GitHub rising — databases"
+      - "GitHub rising — Rust"
+      - "GitHub rising — Go"
+      - "GitHub rising — self-hosted"
+      - GitHub Trending (daily)
+      - Show HN (100+ points)
+  - id: eu-digital
+    name: "EU digital policy & digital identity"
+    description: EUR-Lex acts, Commission initiatives and first-hand EU Digital Identity Wallet releases.
+    category: { name: EU Policy, color: "#1d4ed8", icon: "🇪🇺" }
+    entries:
+      - "EUR-Lex — digital identity & trust services"
+      - "EUR-Lex — AI, data & cybersecurity"
+      - "EUR-Lex — Commission proposals"
+      - "Have Your Say — digital"
+      - "Have Your Say — digital identity"
+      - Shaping Europe's digital future
+      - "EU Digital Identity Wallet — framework releases"
+      - "EU Digital Identity Wallet — reference app releases"
+      - European Parliament — press releases
+      - Euractiv

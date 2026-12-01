@@ -1,0 +1,109 @@
+# Loaded once into an empty database. After that, manage everything from Settings in the UI.
+# Feed URLs are best-effort: if one fails, Settings → Sources shows the error so you can fix or remove it.
+
+categories:
+  - { name: Programming,            color: "#6366f1", icon: "💻" }
+  - { name: Distributed Systems,    color: "#8b5cf6", icon: "🕸️" }
+  - { name: Cloud Computing,        color: "#0ea5e9", icon: "☁️" }
+  - { name: Computer Hardware,      color: "#14b8a6", icon: "🖥️" }
+  - { name: Hacking & Security,     color: "#ef4444", icon: "🛡️" }
+  - { name: Hardware Manufacturing, color: "#f59e0b", icon: "🏭" }
+  - { name: Gaming,                 color: "#22c55e", icon: "🎮" }
+  - { name: Gaming Consoles,        color: "#10b981", icon: "🕹️" }
+  - { name: Drones,                 color: "#64748b", icon: "🛸" }
+  - { name: Aviation,               color: "#3b82f6", icon: "✈️" }
+  - { name: Psychology,             color: "#ec4899", icon: "🧠" }
+  - { name: General Science,        color: "#06b6d4", icon: "🔬" }
+  - { name: Geopolitics,            color: "#a16207", icon: "🌍" }
+  - { name: Entertainment,          color: "#d946ef", icon: "🎬" }
+
+sources:
+  # ── Programming: company engineering blogs ──────────────────────────────
+  - { name: Netflix TechBlog,     type: rss, config: { url: "https://netflixtechblog.com/feed" },          categories: [Programming] }
+  - { name: Spotify Engineering,  type: rss, config: { url: "https://engineering.atspotify.com/feed/" },    categories: [Programming] }
+  - { name: Meta Engineering,     type: rss, config: { url: "https://engineering.fb.com/feed/" },          categories: [Programming] }
+  - { name: Cloudflare Blog,      type: rss, config: { url: "https://blog.cloudflare.com/rss/" },          categories: [Programming, "Hacking & Security"] }
+  - { name: Stripe Blog,          type: rss, config: { url: "https://stripe.com/blog/feed.rss" },          categories: [Programming] }
+  - { name: Dropbox Tech,         type: rss, config: { url: "https://dropbox.tech/feed" },                 categories: [Programming] }
+  - { name: GitHub Engineering,   type: rss, config: { url: "https://github.blog/engineering/feed/" },     categories: [Programming] }
+  - { name: Slack Engineering,    type: rss, config: { url: "https://slack.engineering/feed/" },           categories: [Programming] }
+  - { name: Airbnb Engineering,   type: rss, config: { url: "https://medium.com/feed/airbnb-engineering" }, categories: [Programming] }
+  - { name: Pinterest Engineering, type: rss, config: { url: "https://medium.com/feed/pinterest-engineering" }, categories: [Programming] }
+  - { name: Hacker News (300+ points), type: rss, config: { url: "https://hnrss.org/frontpage?points=300" }, categories: [Programming] }
+
+  # ── Distributed systems ─────────────────────────────────────────────────
+  - { name: Murat Demirbas (Metadata), type: rss, config: { url: "https://muratbuffalo.blogspot.com/feeds/posts/default" }, categories: [Distributed Systems] }
+  - { name: Marc Brooker,         type: rss, config: { url: "https://brooker.co.za/blog/rss.xml" },        categories: [Distributed Systems] }
+  - { name: Aphyr,                type: rss, config: { url: "https://aphyr.com/posts.atom" },              categories: [Distributed Systems] }
+  - name: arXiv cs.DC
+    type: arxiv
+    config: { category: cs.DC, max_results: 30 }
+    refresh_minutes: 360
+    categories: [Distributed Systems]
+
+  # ── Cloud ───────────────────────────────────────────────────────────────
+  - { name: AWS Architecture Blog, type: rss, config: { url: "https://aws.amazon.com/blogs/architecture/feed/" }, categories: [Cloud Computing] }
+  - { name: All Things Distributed, type: rss, config: { url: "https://www.allthingsdistributed.com/atom.xml" }, categories: [Cloud Computing, Distributed Systems] }
+  - { name: Google Cloud Blog,    type: rss, config: { url: "https://cloudblog.withgoogle.com/rss/" },     categories: [Cloud Computing] }
+  - { name: The New Stack,        type: rss, config: { url: "https://thenewstack.io/feed/" },              categories: [Cloud Computing] }
+
+  # ── Hardware ────────────────────────────────────────────────────────────
+  - { name: Chips and Cheese,     type: rss, config: { url: "https://chipsandcheese.com/feed/" },          categories: [Computer Hardware] }
+  - { name: ServeTheHome,         type: rss, config: { url: "https://www.servethehome.com/feed/" },        categories: [Computer Hardware] }
+  - { name: Tom's Hardware,       type: rss, config: { url: "https://www.tomshardware.com/feeds/all" },    categories: [Computer Hardware] }
+  - { name: Phoronix,             type: rss, config: { url: "https://www.phoronix.com/rss.php" },          categories: [Computer Hardware] }
+
+  # ── Hacking & security ──────────────────────────────────────────────────
+  - { name: Krebs on Security,    type: rss, config: { url: "https://krebsonsecurity.com/feed/" },         categories: ["Hacking & Security"] }
+  - { name: Google Project Zero,  type: rss, config: { url: "https://googleprojectzero.blogspot.com/feeds/posts/default" }, categories: ["Hacking & Security"] }
+  - { name: BleepingComputer,     type: rss, config: { url: "https://www.bleepingcomputer.com/feed/" },    categories: ["Hacking & Security"] }
+  - { name: PortSwigger Research, type: rss, config: { url: "https://portswigger.net/research/rss" },      categories: ["Hacking & Security"] }
+
+  # ── Hardware manufacturing ──────────────────────────────────────────────
+  - { name: SemiAnalysis,         type: rss, config: { url: "https://semianalysis.com/feed/" },            categories: [Hardware Manufacturing] }
+  - { name: Fabricated Knowledge, type: rss, config: { url: "https://www.fabricatedknowledge.com/feed" },  categories: [Hardware Manufacturing] }
+  - { name: Asianometry,          type: rss, config: { url: "https://www.asianometry.com/feed" },          categories: [Hardware Manufacturing] }
+
+  # ── Gaming & consoles ───────────────────────────────────────────────────
+  - { name: Eurogamer,            type: rss, config: { url: "https://www.eurogamer.net/feed" },            categories: [Gaming] }
+  - { name: The Verge — Games,    type: rss, config: { url: "https://www.theverge.com/rss/games/index.xml" }, categories: [Gaming] }
+
+  # One broad feed routed into several categories by keywords.
+  - name: The Verge
+    type: rss
+    config: { url: "https://www.theverge.com/rss/index.xml" }
+    categories:
+      - { name: Gaming Consoles,   include: [PlayStation, PS5, Xbox, Nintendo, Switch 2, Steam Deck, console] }
+      - { name: Computer Hardware, include: [GPU, CPU, Nvidia, AMD, Intel, Qualcomm, chip, chips, RAM, SSD] }
+      - { name: Drones,            include: [drone, drones, DJI, UAV] }
+      - { name: Entertainment,     include: [movie, film, TV show, series, trailer, HBO, Disney, streaming, Netflix] }
+
+  # ── Drones ──────────────────────────────────────────────────────────────
+  - { name: DroneDJ,              type: rss, config: { url: "https://dronedj.com/feed/" },                 categories: [Drones] }
+  - { name: DroneLife,            type: rss, config: { url: "https://dronelife.com/feed/" },               categories: [Drones] }
+  - name: arXiv — drones & UAVs
+    type: arxiv
+    config: { category: cs.RO, query: "abs:UAV OR abs:drone OR abs:quadrotor", max_results: 30 }
+    refresh_minutes: 360
+    categories: [Drones]
+
+  # ── Aviation ────────────────────────────────────────────────────────────
+  - { name: Simple Flying,        type: rss, config: { url: "https://simpleflying.com/feed/" },            categories: [Aviation] }
+  - { name: The Air Current,      type: rss, config: { url: "https://theaircurrent.com/feed/" },           categories: [Aviation] }
+
+  # ── Psychology ──────────────────────────────────────────────────────────
+  - { name: PsyPost,              type: rss, config: { url: "https://www.psypost.org/feed/" },             categories: [Psychology] }
+  - { name: ScienceDaily — Mind & Brain, type: rss, config: { url: "https://www.sciencedaily.com/rss/mind_brain.xml" }, categories: [Psychology] }
+
+  # ── General science ─────────────────────────────────────────────────────
+  - { name: Quanta Magazine,      type: rss, config: { url: "https://www.quantamagazine.org/feed/" },      categories: [General Science] }
+  - { name: Nature,               type: rss, config: { url: "https://www.nature.com/nature.rss" },         categories: [General Science] }
+  - { name: Ars Technica — Science, type: rss, config: { url: "https://feeds.arstechnica.com/arstechnica/science" }, categories: [General Science] }
+
+  # ── Geopolitics ─────────────────────────────────────────────────────────
+  - { name: Foreign Affairs,      type: rss, config: { url: "https://www.foreignaffairs.com/rss.xml" },    categories: [Geopolitics] }
+  - { name: War on the Rocks,     type: rss, config: { url: "https://warontherocks.com/feed/" },           categories: [Geopolitics] }
+  - { name: Foreign Policy,       type: rss, config: { url: "https://foreignpolicy.com/feed/" },           categories: [Geopolitics] }
+
+  # ── Entertainment ───────────────────────────────────────────────────────
+  - { name: Variety,              type: rss, config: { url: "https://variety.com/feed/" },                 categories: [Entertainment] }
